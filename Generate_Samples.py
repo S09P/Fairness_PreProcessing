@@ -94,7 +94,7 @@ def generate_samples(no_of_samples,df,df_name,protected_attribute):
                     mutant.append(np.random.choice([child_candidate_1[key], child_candidate_2[key]]))
             else:
                 if x1 <= x3:
-                    mutant.append(0.6*parent_candidate[key] + 0.25 * child_candidate_1[key] + 0.15*parent_candidate[key])
+                    mutant.append(0.6*parent_candidate[key] + 0.25 * child_candidate_1[key] + 0.15*child_candidate_2[key])
                 else:
                      mutant.append((x3*parent_candidate[key])/(x1+x3) + (x1*child_candidate_1[key])/(x1+x3))
         total_data.append(mutant)
